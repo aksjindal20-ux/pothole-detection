@@ -8,8 +8,8 @@
 #define IN3 7
 #define IN4 6
 
-const char* ssid = "Airtel_Akkibaba";  // PUT YOUR WIFI NAME HERE
-const char* password = "Akki@2025";  // PUT YOUR WIFI PASSWORD HERE
+const char* ssid = "   ";  // PUT YOUR WIFI NAME HERE
+const char* password = "   ";  // PUT YOUR WIFI PASSWORD HERE
 
 WiFiServer server(80);
 
